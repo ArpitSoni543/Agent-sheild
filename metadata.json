@@ -1,0 +1,6 @@
+{
+  "name": "AgentShield",
+  "description": "Self-hosted runtime AI Action Firewall with zero-credential isolation, deterministic parameter policies, SHA-256 bound human approvals, hash-chained audit logs, Digital Twin replay, and Gmail Help Desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
